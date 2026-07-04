@@ -63,7 +63,11 @@ uint16_t ring_buffer_available(ring_buffer_t *rb) {
            (BUF_SIZE - rb->tail + rb->head);
 }
 
-
+int test()
+{
+    printf("hello world\n");
+    return 0;
+}
 
 int main() {
     ring_buffer_t rb;
@@ -86,7 +90,7 @@ int main() {
     while (ring_buffer_read(&rb, &data)) {
         printf("Read: %d\n", data);
     }
-
+    test();
     printf("Available bytes: %u\n", ring_buffer_available(&rb));
     return 0;
 }
